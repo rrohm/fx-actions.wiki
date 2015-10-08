@@ -104,14 +104,3 @@ That's it! Soon there will be more information in the wiki pages, e.g. on
 * enabling and disabling actions with bindings
 * binding actions to keyboard shortcuts
 * ...
-
-
-Project History
-===============
-
-2015-05-04   New project description online, minor updates in code and javadocs.
-
-2014-09-16   License decision made, it is  LGPL 2.1.
-
-2014-07-14   The repository has been just created. Code follows!
-
