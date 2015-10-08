@@ -1,4 +1,4 @@
-fx-actions
+Welcome to fx-actions!
 ==========
 
 A small but versatile framework for speeding up development of JavaFX and FXML
